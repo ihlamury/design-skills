@@ -1,6 +1,6 @@
 ---
 name: linear-ui-skills
-description: Linear's UI design system. Use when building interfaces inspired by Linear's aesthetic - dark mode, Inter font, 4px grid.
+description: "Linear's UI design system for building issue trackers, project boards, and command-palette interfaces with precise typography. Use when building Linear-inspired UIs, dark-mode dashboards, productivity tools, or minimal project management interfaces — dark mode, Inter font, 4px grid."
 license: MIT
 metadata:
   author: design-skills
@@ -38,13 +38,29 @@ Reference these guidelines when:
 | `text-tertiary` | #444749 | rgb(68,71,73) | Additional text |
 | `border-default` | #B0B1B1 | rgb(176,177,177) | Subtle borders, dividers |
 
+### Quick Start
+
+```css
+:root {
+  --surface-base: #080A0A;
+  --surface-raised: #D2D2D3;
+  --text-primary: #5C5C5C;
+  --text-secondary: #2D2E30;
+  --accent: #5E6AD2;
+  --border-default: #B0B1B1;
+  --radius-default: 6px;
+  --font-family: 'Inter', sans-serif;
+  --grid: 4px;
+}
+```
+
 ## Typography
 
 - MUST use `Inter` as primary font family
 - SHOULD use single font family for consistency
 - MUST use `60px` / `700` for primary headings
 - MUST use `17px` / `400` for body text
-- SHOULD reduce font weights (currently 4 detected)
+- SHOULD limit font weights to 3–4 for consistency
 - MUST use `text-balance` for headings and `text-pretty` for body text
 - SHOULD use `tabular-nums` for numeric data
 - NEVER modify letter-spacing unless explicitly requested
@@ -64,12 +80,6 @@ Reference these guidelines when:
 | `caption` | Inter | 9px | 400 | #545557 | 1 |
 | `label` | Inter | 9px | 400 | #565759 | 1 |
 
-### Typography Reference
-
-**Font Families:**
-- `Inter` (used 13x)
-
-**Font Sizes:** 9px, 12px, 13px, 14px, 15px, 16px, 17px, 60px
 
 ## Spacing
 
@@ -87,23 +97,14 @@ Reference these guidelines when:
 - NEVER use arbitrary border-radius values (use design scale)
 - SHOULD use subtle borders (1px) for element separation
 
-### Border Radius Reference
-
-**Scale:** 6px, 8px
 
 ## Layout
 
 - MUST design for 1920px base viewport width
-- SHOULD use consistent element widths: 52px
 - SHOULD maintain text-heavy layout with clear hierarchy
 - NEVER use `h-screen`, use `h-dvh` for full viewport height
 - MUST respect `safe-area-inset` for fixed elements
 - SHOULD use `size-*` for square elements instead of `w-*` + `h-*`
-
-### Detected Layout Patterns
-
-- **Main Content**: width: 1920px, height: 1013px
-- **Header**: height: 63px
 
 ## Components
 
