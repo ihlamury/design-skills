@@ -4,6 +4,10 @@ Opinionated UI constraints extracted from the best design systems. Use these ski
 
 **87 design skills** extracted from leading companies including Linear, Stripe, Figma, Apple, and more.
 
+> **Want your own brand, not someone else's?** [design-drift](https://github.com/ihlamury/design-drift) reads your live
+> site from a link and locks its design system and brand feel for Claude, Cursor and Codex, then checks new UI code
+> against it. Free first look; full files $5 per site, once.
+
 ## Installation
 
 ### Claude Code / Cursor / Copilot
