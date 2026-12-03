@@ -1,6 +1,6 @@
 ---
 name: notion-ui-skills
-description: Notion's UI design system. Use when building interfaces inspired by Notion's aesthetic - light mode, Inter font, 4px grid.
+description: "Notion's UI design system for building content-first interfaces, wiki-style pages, and block-based editors. Use when building Notion-inspired UIs, knowledge base layouts, document editors, or sidebar-driven navigation — light mode, Inter font, 4px grid."
 license: MIT
 metadata:
   author: design-skills
@@ -24,7 +24,7 @@ Reference these guidelines when:
 - SHOULD use light backgrounds for primary surfaces
 - MUST use `#F6F6F6` as page background (`surface-base`)
 - MUST use `#97CAEE` for primary actions and focus states (`accent`)
-- SHOULD reduce color palette (currently 15 colors detected)
+- SHOULD limit color palette to essential semantic tokens
 - MUST maintain text contrast ratio of at least 4.5:1 for accessibility
 
 ### Semantic Tokens
@@ -40,13 +40,29 @@ Reference these guidelines when:
 | `border-default` | #EDEEEC | rgb(237,238,236) | Subtle borders, dividers |
 | `accent` | #97CAEE | rgb(151,202,238) | Primary actions, links, focus |
 
+### Quick Start
+
+```css
+:root {
+  --surface-base: #F6F6F6;
+  --surface-raised: #E5E5E4;
+  --text-primary: #5D686A;
+  --text-secondary: #3E3E3E;
+  --accent: #97CAEE;
+  --border-default: #EDEEEC;
+  --radius-default: 4px;
+  --font-family: 'Inter', sans-serif;
+  --grid: 4px;
+}
+```
+
 ## Typography
 
 - MUST use `Inter` as primary font family
 - SHOULD use single font family for consistency
 - MUST use `66px` / `700` for primary headings
 - MUST use `16px` / `500` for body text
-- SHOULD reduce font weights (currently 6 detected)
+- SHOULD limit font weights to 3–4 for consistency
 - MUST use `text-balance` for headings and `text-pretty` for body text
 - SHOULD use `tabular-nums` for numeric data
 - NEVER modify letter-spacing unless explicitly requested
@@ -66,12 +82,6 @@ Reference these guidelines when:
 | `body-secondary` | Inter | 16px | 400 | #9B9B9B | 1 |
 | `body-secondary` | Inter | 15px | 400 | #5F5F5F | 2 |
 
-### Typography Reference
-
-**Font Families:**
-- `Inter` (used 33x)
-
-**Font Sizes:** 8px, 10px, 11px, 12px, 13px, 14px, 15px, 16px, 18px, 19px, 21px, 27px, 29px, 66px
 
 ## Spacing
 
@@ -89,37 +99,22 @@ Reference these guidelines when:
 - NEVER use arbitrary border-radius values (use design scale)
 - SHOULD use subtle borders (1px) for element separation
 
-### Border Radius Reference
-
-**Scale:** 3px, 4px, 6px, 15px
 
 ## Layout
 
 - MUST design for 1920px base viewport width
-- SHOULD use consistent element widths: 16px, 13px, 17px, 18px, 10px
 - SHOULD maintain text-heavy layout with clear hierarchy
 - NEVER use `h-screen`, use `h-dvh` for full viewport height
 - MUST respect `safe-area-inset` for fixed elements
 - SHOULD use `size-*` for square elements instead of `w-*` + `h-*`
 
-### Detected Layout Patterns
-
-- **Main Content**: width: 1920px, height: 1080px
-- **Main Content**: width: 1822px, height: 1008px
-
 ## Components
-
-- MUST use `0px` height for input fields
 
 ### Buttons
 
 | Variant | Background | Text | Border | Height | Radius |
 |---------|------------|------|--------|--------|--------|
 | Ghost | transparent | #767674 | none | - | - |
-
-### Inputs
-
-- Height: `0px`
 
 ## Interactive States
 

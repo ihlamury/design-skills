@@ -1,6 +1,6 @@
 ---
 name: slack-ui-skills
-description: Slack's UI design system. Use when building interfaces inspired by Slack's aesthetic - light mode, Inter font, 4px grid.
+description: "Slack's UI design system for styling components, building sidebar and channel layouts, and applying color tokens. Use when building Slack-inspired interfaces, chat app UIs, messaging layouts, or workspace-style navigation — light mode, Inter font, 4px grid."
 license: MIT
 metadata:
   author: design-skills
@@ -24,7 +24,7 @@ Reference these guidelines when:
 - SHOULD use light backgrounds for primary surfaces
 - MUST use `#FFFFFF` as page background (`surface-base`)
 - MUST use `#481652` for primary actions and focus states (`accent`)
-- SHOULD reduce color palette (currently 31 colors detected)
+- SHOULD limit color palette to essential semantic tokens
 - MUST maintain text contrast ratio of at least 4.5:1 for accessibility
 
 ### Semantic Tokens
@@ -40,13 +40,29 @@ Reference these guidelines when:
 | `border-default` | #BDA6BE | rgb(189,166,190) | Subtle borders, dividers |
 | `accent` | #481652 | rgb(72,22,82) | Primary actions, links, focus |
 
+### Quick Start
+
+```css
+:root {
+  --surface-base: #FFFFFF;
+  --surface-raised: #D9EDE7;
+  --text-primary: #0F0F0F;
+  --text-secondary: #6B9389;
+  --accent: #481652;
+  --border-default: #BDA6BE;
+  --radius-default: 4px;
+  --font-family: 'Inter', sans-serif;
+  --grid: 4px;
+}
+```
+
 ## Typography
 
 - MUST use `Inter` as primary font family
 - SHOULD use single font family for consistency
 - MUST use `61px` / `700` for primary headings
 - MUST use `22px` / `500` for body text
-- SHOULD reduce font weights (currently 5 detected)
+- SHOULD limit font weights to 3–4 for consistency
 - MUST use `text-balance` for headings and `text-pretty` for body text
 - SHOULD use `tabular-nums` for numeric data
 - NEVER modify letter-spacing unless explicitly requested
@@ -66,12 +82,6 @@ Reference these guidelines when:
 | `text-18px` | Inter | 18px | 400 | #7A7A7A | 1 |
 | `text-17px` | Inter | 17px | 400 | #6B9389 | 1 |
 
-### Typography Reference
-
-**Font Families:**
-- `Inter` (used 53x)
-
-**Font Sizes:** 6px, 7px, 8px, 9px, 10px, 11px, 12px, 13px, 14px, 15px, 16px, 17px, 18px, 20px, 21px, 22px, 49px, 50px, 61px
 
 ## Spacing
 
@@ -89,36 +99,22 @@ Reference these guidelines when:
 - NEVER use arbitrary border-radius values (use design scale)
 - SHOULD use subtle borders (1px) for element separation
 
-### Border Radius Reference
-
-**Scale:** 1px, 3px, 4px, 8px, 9px, 16px
 
 ## Layout
 
 - MUST design for 1920px base viewport width
-- SHOULD use consistent element widths: 15px, 67px, 13px, 16px, 17px
 - SHOULD maintain text-heavy layout with clear hierarchy
 - NEVER use `h-screen`, use `h-dvh` for full viewport height
 - MUST respect `safe-area-inset` for fixed elements
 - SHOULD use `size-*` for square elements instead of `w-*` + `h-*`
 
-### Detected Layout Patterns
-
-- **Main Content**: width: 1920px, height: 619px
-
 ## Components
-
-- MUST use `0px` height for input fields
 
 ### Buttons
 
 | Variant | Background | Text | Border | Height | Radius |
 |---------|------------|------|--------|--------|--------|
 | Ghost | transparent | #5B887D | none | - | - |
-
-### Inputs
-
-- Height: `0px`
 
 ## Interactive States
 

@@ -1,6 +1,6 @@
 ---
 name: figma-ui-skills
-description: Figma's UI design system. Use when building interfaces inspired by Figma's aesthetic - light mode, Inter font, 4px grid.
+description: "Figma's UI design system for building design tool interfaces, canvas-based UIs, and collaborative editing layouts. Use when building Figma-inspired interfaces, creative tool UIs, design platform layouts, or collaborative workspace screens — light mode, Inter font, 4px grid."
 license: MIT
 metadata:
   author: design-skills
@@ -24,7 +24,7 @@ Reference these guidelines when:
 - SHOULD use light backgrounds for primary surfaces
 - MUST use `#FFFFFF` as page background (`surface-base`)
 - MUST use `#BEBAF6` for primary actions and focus states (`accent`)
-- SHOULD reduce color palette (currently 12 colors detected)
+- SHOULD limit color palette to essential semantic tokens
 - MUST maintain text contrast ratio of at least 4.5:1 for accessibility
 
 ### Semantic Tokens
@@ -40,13 +40,29 @@ Reference these guidelines when:
 | `border-default` | #4D3ECF | rgb(77,62,207) | Subtle borders, dividers |
 | `accent` | #BEBAF6 | rgb(190,186,246) | Primary actions, links, focus |
 
+### Quick Start
+
+```css
+:root {
+  --surface-base: #FFFFFF;
+  --surface-raised: #3A28FA;
+  --text-primary: #545454;
+  --text-secondary: #262626;
+  --accent: #BEBAF6;
+  --border-default: #4D3ECF;
+  --radius-default: 3px;
+  --font-family: 'Inter', sans-serif;
+  --grid: 4px;
+}
+```
+
 ## Typography
 
 - MUST use `Inter` as primary font family
 - SHOULD use single font family for consistency
 - MUST use `57px` / `extra_bold` for primary headings
 - MUST use `36px` / `700` for body text
-- SHOULD reduce font weights (currently 5 detected)
+- SHOULD limit font weights to 3–4 for consistency
 - MUST use `text-balance` for headings and `text-pretty` for body text
 - SHOULD use `tabular-nums` for numeric data
 - NEVER modify letter-spacing unless explicitly requested
@@ -66,12 +82,6 @@ Reference these guidelines when:
 | `text-18px` | Inter | 18px | semi_bold | #373737 | 1 |
 | `text-17px` | Inter | 17px | semi_bold | #313131 | 1 |
 
-### Typography Reference
-
-**Font Families:**
-- `Inter` (used 23x)
-
-**Font Sizes:** 13px, 14px, 15px, 16px, 17px, 18px, 20px, 22px, 26px, 28px, 30px, 36px, 57px
 
 ## Spacing
 
@@ -89,24 +99,14 @@ Reference these guidelines when:
 - NEVER use arbitrary border-radius values (use design scale)
 - SHOULD use subtle borders (1px) for element separation
 
-### Border Radius Reference
-
-**Scale:** 3px, 4px
 
 ## Layout
 
 - MUST design for 1920px base viewport width
-- SHOULD use consistent element widths: 36px, 12px, 18px, 79px, 21px
 - SHOULD maintain text-heavy layout with clear hierarchy
 - NEVER use `h-screen`, use `h-dvh` for full viewport height
 - MUST respect `safe-area-inset` for fixed elements
 - SHOULD use `size-*` for square elements instead of `w-*` + `h-*`
-
-### Detected Layout Patterns
-
-- **Main Content**: width: 1920px, height: 900px
-- **Main Content**: width: 1602px, height: 617px
-- **Header**: height: 81px
 
 ## Components
 
